@@ -1,0 +1,9 @@
+xarray>=2025.1
+zarr>=3.0
+numcodecs>=0.15
+pandas>=2.2
+pyarrow>=19
+cfgrib>=0.9.15
+eccodes>=2.40
+pyproj>=3.7
+netCDF4>=1.7

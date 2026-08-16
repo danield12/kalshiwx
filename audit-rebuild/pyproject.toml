@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalshiwx"
+version = "0.1.0"
+description = "Build model and observation archives for Kalshi daily-temperature research"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "kalshiwx contributors"}]
+
+[project.scripts]
+kalshiwx = "kalshiwx.cli:main"
+kalshiwx-paper = "kalshiwx.paper_cli:main"
+kalshiwx-scan = "kalshiwx.scanner_cli:main"
+kalshiwx-paper-bot = "kalshiwx.runner_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
